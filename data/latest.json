@@ -70,38 +70,38 @@
     ],
     "summary": null
   },
-  "updatedAt": "2026-12-02T16:50:25.233Z",
+  "updatedAt": "2026-12-03T08:50:00.808Z",
   "kr": {
     "title": "한국 증시 마감",
-    "date": "2026-12-02",
-    "updatedAt": "2026-12-02T04:10:54.617Z",
+    "date": "2026-12-03",
+    "updatedAt": "2026-12-03T08:50:00.808Z",
     "quotes": [
       {
         "symbol": "^KS11",
         "name": "KOSPI",
         "kind": "index",
-        "price": 5329.2,
-        "change": 44.61992187499982,
-        "changePct": 0.8443418628416589,
-        "text": "KOSPI 5,329.20 (+0.84%)"
+        "price": 5518.27,
+        "change": 169.41013671875044,
+        "changePct": 3.1672195766749076,
+        "text": "KOSPI 5,518.27 (+3.17%)"
       },
       {
         "symbol": "^KQ11",
         "name": "KOSDAQ",
         "kind": "index",
-        "price": 733.48,
-        "change": 1.7600292968750182,
-        "changePct": 0.2405331776285632,
-        "text": "KOSDAQ 733.48 (+0.24%)"
+        "price": 756.13,
+        "change": 23.929987792968745,
+        "changePct": 3.268231001640913,
+        "text": "KOSDAQ 756.13 (+3.27%)"
       },
       {
         "symbol": "KRW=X",
         "name": "원/달러",
         "kind": "fx",
-        "price": 1326.88,
-        "change": 2.900019531250109,
-        "changePct": 0.21903801976094597,
-        "text": "원/달러 1,326.9원 (+2.9)"
+        "price": 1321.68,
+        "change": -5.799980468749936,
+        "changePct": -0.4369166054543353,
+        "text": "원/달러 1,321.7원 (-5.8)"
       }
     ],
     "summary": null
